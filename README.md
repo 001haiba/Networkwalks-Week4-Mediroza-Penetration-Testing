@@ -68,10 +68,14 @@ Key Takeaway: This project improved my practical understanding of web applicatio
 
 #Screenshots
 
-![](Task-Module-1.png)
-![](Task-2-Result.png)
-![](others-1.png)
-![](others-2.png)
+![](PDF1.png)
+![](PDF2.png)
+![](PDF-3.png)
+![](Picture-1.png)
+![](steps-old.png)
+![](old-1.png)
+![](old-2.png)
+![](old-3.png)
 
 # 👤 Author
 
